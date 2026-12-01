@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hs-classify-hero-en-dark.webp">
-  <img src="docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="Imagem do dsh-hs-classify: à esquerda, o nome e as frases de valor; à direita, um registo de classificação de mercadorias cujo cabeçalho não declara a versão da pauta e cuja linha 1 tem a subposição 847140, que não coincide com o código 8471300000; abaixo, o código é dividido em dez células de dígitos com parênteses de capítulo 2, posição 4, subposição 6 e código 10; a linha inferior mostra issues[] 4 e skipped[] 1, com a conclusão deixada ao revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="Imagem do dsh-hs-classify: à esquerda, o nome e as frases de valor; à direita, um registo de classificação de mercadorias cujo cabeçalho não declara a versão da pauta e cuja linha 1 tem a subposição 847140, que não coincide com o código 8471300000; abaixo, o código é dividido em dez células de dígitos com parênteses de capítulo 2, posição 4, subposição 6 e código 10; a linha inferior mostra issues[] 4 e skipped[] 1, com a conclusão deixada ao revisor">
 </picture>
 
 # dsh-hs-classify
@@ -41,11 +41,11 @@ dsh plugin --profile <name> add dsh-hs-classify
 `dsh-hs-classify` lê um registo de classificação de mercadorias — o cabeçalho do declarante mais uma linha por item — e verifica a estrutura dos números que regista: se o código de mercadoria tem dez dígitos, se o capítulo, a posição e a subposição são prefixos sucessivos desse código, se os níveis vão do mais geral para o mais específico, se cada linha regista um fundamento de classificação, se o cabeçalho declara a versão da pauta a que os códigos pertencem, se os números de item são únicos no registo e se não resta nenhum marcador de modelo por substituir na designação. Devolve as diferenças como «que linha, que coluna, o que difere», e cada verificação que não pôde correr aparece em `skipped` com o motivo. Não altera o original, não envia o material, não consulta a pauta e não decide em que código as mercadorias devem ser classificadas.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hs-classify-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-hs-classify: o cabeçalho do registo e duas linhas de material à esquerda; o código de dez dígitos sobe uma escada de prefixos 2 / 4 / 6 / 10, onde a subposição 847140 diverge do código 8471300000 no dígito 5; o cabeçalho e os restantes campos de linha marcam a regra que lê cada um; à direita, dois canais — issues[] (4 diferenças) e skipped[] (1 não executada) — convergem na projeção markdown / reportJson de buildView(), com a conclusão deixada ao revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-hs-classify: o cabeçalho do registo e duas linhas de material à esquerda; o código de dez dígitos sobe uma escada de prefixos 2 / 4 / 6 / 10, onde a subposição 847140 diverge do código 8471300000 no dígito 5; o cabeçalho e os restantes campos de linha marcam a regra que lê cada um; à direita, dois canais — issues[] (4 diferenças) e skipped[] (1 não executada) — convergem na projeção markdown / reportJson de buildView(), com a conclusão deixada ao revisor">
 </picture>
 
-![dsh-hs-classify: execução real de terminal](docs/assets/dsh-hs-classify-demo.gif)
+![dsh-hs-classify: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

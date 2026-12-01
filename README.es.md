@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hs-classify-hero-en-dark.webp">
-  <img src="docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="Imagen de dsh-hs-classify: a la izquierda, el nombre y las frases de valor; a la derecha, un registro de clasificación de mercancías cuya cabecera no declara la versión del arancel y cuya fila 1 tiene la subpartida 847140, que no coincide con el código 8471300000; debajo, el código se divide en diez celdas de dígitos con corchetes de capítulo 2, partida 4, subpartida 6 y código 10; la línea inferior muestra issues[] 4 y skipped[] 1, y la conclusión queda en el revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="Imagen de dsh-hs-classify: a la izquierda, el nombre y las frases de valor; a la derecha, un registro de clasificación de mercancías cuya cabecera no declara la versión del arancel y cuya fila 1 tiene la subpartida 847140, que no coincide con el código 8471300000; debajo, el código se divide en diez celdas de dígitos con corchetes de capítulo 2, partida 4, subpartida 6 y código 10; la línea inferior muestra issues[] 4 y skipped[] 1, y la conclusión queda en el revisor">
 </picture>
 
 # dsh-hs-classify
@@ -41,11 +41,11 @@ dsh plugin --profile <name> add dsh-hs-classify
 `dsh-hs-classify` lee un registro de clasificación de mercancías —la cabecera del declarante más una fila por partida— y comprueba la estructura de los números que registra: que el código de mercancía tenga diez dígitos, que el capítulo, la partida y la subpartida sean prefijos sucesivos de ese código, que los niveles vayan de lo general a lo específico, que cada fila registre una base de clasificación, que la cabecera declare la versión del arancel a la que pertenecen los códigos, que los números de ítem sean únicos en el registro y que no quede ningún marcador de plantilla sin sustituir en la denominación. Devuelve las diferencias como «qué fila, qué columna, qué difiere», y cada comprobación que no pudo ejecutarse aparece en `skipped` con su motivo. No modifica el original, no sube el material, no consulta el arancel y no decide en qué código deben clasificarse las mercancías.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-hs-classify-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="Estructura de dsh-hs-classify: la cabecera del registro y dos filas de material a la izquierda; el código de diez dígitos sube por una escalera de prefijos 2 / 4 / 6 / 10, donde la subpartida 847140 se separa del código 8471300000 en el dígito 5; la cabecera y los demás campos de fila marcan la regla que lee cada uno; a la derecha, dos canales — issues[] (4 diferencias) y skipped[] (1 no ejecutada) — confluyen en la proyección markdown / reportJson de buildView(), con la conclusión en el revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="Estructura de dsh-hs-classify: la cabecera del registro y dos filas de material a la izquierda; el código de diez dígitos sube por una escalera de prefijos 2 / 4 / 6 / 10, donde la subpartida 847140 se separa del código 8471300000 en el dígito 5; la cabecera y los demás campos de fila marcan la regla que lee cada uno; a la derecha, dos canales — issues[] (4 diferencias) y skipped[] (1 no ejecutada) — confluyen en la proyección markdown / reportJson de buildView(), con la conclusión en el revisor">
 </picture>
 
-![dsh-hs-classify: ejecución real de terminal](docs/assets/dsh-hs-classify-demo.gif)
+![dsh-hs-classify: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
