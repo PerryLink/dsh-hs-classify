@@ -11,7 +11,7 @@
 
 Un verificador de DeepSeek Harness para declarantes y clasificadores de aduanas: solo comprueba la coherencia estructural de los códigos y los niveles — no modifica el original, no consulta el arancel y no emite un dictamen de clasificación.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

@@ -7,13 +7,13 @@
 
 # dsh-hs-classify
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Check a whole commodity-classification register: which row, which column, what differs — one line at a time.**
 
 A DeepSeek Harness checker for customs declarants and classifiers: it checks the self-consistency of codes and levels only — no edits, no tariff lookup, no classification verdict.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
