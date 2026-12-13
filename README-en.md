@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="dsh-hs-classify hero: the left column carries the name and the value lines; on the right, a commodity-classification register whose header declares no tariff version and whose row 1 subheading 847140 does not match commodity code 8471300000; below it the code is laid out as ten digit cells with brackets for chapter 2, heading 4, subheading 6 and code 10; the bottom line shows issues[] 4 and skipped[] 1, with the verdict left to the reviewer">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-tool-card-2026-12-13.png" width="100%" alt="dsh-hs-classify real tool-result card: the hs_classify call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real commodity-classification check report (totals: 0 errors · 2 warnings · 0 references; HC-001 `hsCode` "84713000" does not match `^[0-9]{10}$`, HC-002 it has only 8 digits)">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>hs_classify</code> tool result — the absolute path of the sample commodity-classification register as input and the tool's genuine Markdown check report as output (totals: 0 errors · 2 warnings · 0 references; HC-001: row 1's <code>hsCode</code> "84713000" does not match <code>^[0-9]{10}$</code>; HC-002: it has 8 digits instead of 10; 0 rules skipped). The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-hs-classify
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check a whole commodity-classification register: which row, which column, what differs — one line at a time.**
 
@@ -328,6 +327,8 @@ node samples/quickstart/run.mjs
 | `tests/` | vitest; every rule has a paired compliant/violating fixture |
 | `samples/quickstart/` | the re-runnable minimal sample and its expected result |
 | `scripts/` | gate scripts and the asset generator |
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-hs-classify-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The README images are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow for the hero banners, hand-written SVG for the structure diagram; run `python scripts/gen-readme-assets.py`), producing `docs/assets/dsh-hs-classify-hero-{zh,en}-{light,dark}.webp` and `docs/assets/dsh-hs-classify-flow-v5-{light,dark}.svg`. The older flow diagrams stay on disk so external links keep resolving. This repository has no benchmark data, so no evidence chart is drawn.
 

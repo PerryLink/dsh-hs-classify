@@ -6,6 +6,12 @@
 
 - Docs: the Spanish, Portuguese and Hindi READMEs now state the current version (`0.2.20`) like the Chinese and English ones; the sync gate checked sections and install commands but not the version line, so the three translations had drifted without a line at all. Docs only, no API change.
 
+## [0.2.21] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-hs-classify-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `hs_classify` output on `samples/quickstart/input/HC-001-unsafe.json` (2 warnings: HC-001 hsCode 84713000 does not match `^[0-9]{10}$`, HC-002 it has 8 digits instead of 10; 0 rules skipped). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. `package.json#files` ships the new png; README version lines synced to 0.2.21. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.20] - 2026-12-13
 
 ### Changed

@@ -12,5 +12,37 @@
     "alt": "Animated dsh-hs-classify terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-hs-classify-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-hs-classify real tool-result card: the hs_classify call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real commodity-classification check report (totals: 0 errors · 2 warnings · 0 references; HC-001 `hsCode` \"84713000\" does not match `^[0-9]{10}$`, HC-002 it has only 8 digits)",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the hs_classify tool result from a fixture session built with the plugin's real output on samples/quickstart/input/HC-001-unsafe.json (2 warnings: HC-001 hsCode 84713000 does not match ^[0-9]{10}$, HC-002 it has 8 digits instead of 10; 0 rules skipped). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T13:02:54.329Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-l/toolview-hs-classify-20261213/session.v4.jsonl",
+    "session_id": "toolview-hs-classify-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-l/scripts/capture-real-v3.mjs <token-url-file> toolview-hs-classify-20261213 hs_classify docs/assets/dsh-hs-classify-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"hs_classify\"]",
+      "card_state_ok": "[data-tool=\"hs_classify\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"hs_classify\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"hs_classify\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"hs_classify\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-hs-classify 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 2 · 参考 0\", \"## 差异明细\" and \"### warn（2 条）\"",
+      "output contains \"`HC-001` [第1行 · 字段 hsCode] 第 1 行「hsCode」的值「84713000」不符合配置的形式\" and \"`HC-002` [第1行 · 字段 hsCode] 第 1 行「hsCode」为「84713000」，共 8 位，不是 10 位\"",
+      "output contains the 未执行的检查 section and the disclaimer",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "1700cd166de839f77f33cd382a63b37c31966954f4ad457c101813f372967060",
+    "image_bytes": 100742
   }
 ]

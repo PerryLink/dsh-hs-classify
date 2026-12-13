@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="Imagen de dsh-hs-classify: a la izquierda, el nombre y las frases de valor; a la derecha, un registro de clasificación de mercancías cuya cabecera no declara la versión del arancel y cuya fila 1 tiene la subpartida 847140, que no coincide con el código 8471300000; debajo, el código se divide en diez celdas de dígitos con corchetes de capítulo 2, partida 4, subpartida 6 y código 10; la línea inferior muestra issues[] 4 y skipped[] 1, y la conclusión queda en el revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-hs-classify: la llamada hs_classify expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe real de comprobación de clasificación (totales: 0 errores · 2 avisos · 0 referencias; HC-001 `hsCode` "84713000" no cumple `^[0-9]{10}$`, HC-002 solo tiene 8 dígitos)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>hs_classify</code> — la ruta absoluta del registro de clasificación de muestra como entrada y el informe Markdown real de la herramienta como salida (totales: 0 errores · 2 avisos · 0 referencias; HC-001: el <code>hsCode</code> de la fila 1, "84713000", no cumple <code>^[0-9]{10}$</code>; HC-002: tiene 8 dígitos en lugar de 10; 0 reglas omitidas). La sesión es un fixture construido a partir de la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-hs-classify
 
-Versión actual `0.2.20`.
+Versión actual `0.2.21`.
 
 **Verifica un registro completo de clasificación de mercancías: qué fila, qué columna y qué difiere, una por una.**
 
@@ -328,6 +327,8 @@ node samples/quickstart/run.mjs
 | `tests/` | vitest; cada regla tiene un fixture conforme y otro infractor |
 | `samples/quickstart/` | la muestra mínima reejecutable y su resultado esperado |
 | `scripts/` | scripts de puerta y el generador de imágenes |
+
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-hs-classify-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Las imágenes del README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para las bandas hero, SVG escrito a mano para el diagrama de estructura; ejecute `python scripts/gen-readme-assets.py`), que produce `docs/assets/dsh-hs-classify-hero-{zh,en}-{light,dark}.webp` y `docs/assets/dsh-hs-classify-flow-v5-{light,dark}.svg`. Los antiguos diagramas de flujo se conservan en `docs/assets/` para que los enlaces externos sigan resolviendo. Este repositorio no tiene datos de benchmark, así que no se dibuja gráfico de evidencia.
 

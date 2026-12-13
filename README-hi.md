@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-en-light.webp" width="100%" alt="dsh-hs-classify चित्र: बाईं ओर नाम और मूल्य-पंक्तियाँ; दाईं ओर एक माल-वर्गीकरण रजिस्टर, जिसका हेडर टैरिफ़ संस्करण नहीं बताता और पंक्ति 1 की उप-हेडिंग 847140 माल-कोड 8471300000 से मेल नहीं खाती; नीचे कोड दस अंक-कोष्ठों में बाँटा गया है, अध्याय 2, हेडिंग 4, उप-हेडिंग 6 और कोड 10 के कोष्ठों के साथ; अंतिम पंक्ति में issues[] 4 और skipped[] 1 हैं, निर्णय समीक्षक के पास है">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-tool-card-2026-12-13.png" width="100%" alt="dsh-hs-classify का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में hs_classify कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और वास्तविक वर्गीकरण जाँच रिपोर्ट (कुल: 0 त्रुटि · 2 चेतावनी · 0 संदर्भ; HC-001 का hsCode "84713000" `^[0-9]{10}$` से मेल नहीं खाता, HC-002 में केवल 8 अंक हैं)">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>hs_classify</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना वर्गीकरण-रजिस्टर का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (कुल: 0 त्रुटि · 2 चेतावनी · 0 संदर्भ; HC-001: पंक्ति 1 का <code>hsCode</code> "84713000" <code>^[0-9]{10}$</code> से मेल नहीं खाता; HC-002: 10 के बजाय केवल 8 अंक; 0 नियम छोड़े गए)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-hs-classify
 
-वर्तमान संस्करण `0.2.20`।
+वर्तमान संस्करण `0.2.21`।
 
 **पूरा माल-वर्गीकरण रजिस्टर एक बार जाँचें: कौन-सी पंक्ति, कौन-सा कॉलम, क्या अंतर है — एक-एक करके।**
 
@@ -328,6 +327,8 @@ node samples/quickstart/run.mjs
 | `tests/` | vitest; हर नियम के लिए अनुरूप/उल्लंघन फ़िक्स्चर की जोड़ी |
 | `samples/quickstart/` | दोबारा चलाया जा सकने वाला न्यूनतम नमूना और अपेक्षित परिणाम |
 | `scripts/` | गेट स्क्रिप्ट और चित्र जनरेटर |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-hs-classify-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 README के चित्र [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप से बनते हैं (hero बैनर के लिए Pillow, संरचना-चित्र के लिए हाथ से लिखा SVG; चलाएँ `python scripts/gen-readme-assets.py`), जो `docs/assets/dsh-hs-classify-hero-{zh,en}-{light,dark}.webp` और `docs/assets/dsh-hs-classify-flow-v5-{light,dark}.svg` बनाता है। पुराने प्रवाह-चित्र `docs/assets/` में बाहरी लिंक टूटने से बचाने के लिए रखे गए हैं। इस रेपो में benchmark डेटा नहीं है, इसलिए evidence चित्र नहीं बनाया जाता।
 

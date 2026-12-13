@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-hero-zh-light.webp" width="100%" alt="dsh-hs-classify 配图：左列是插件名与价值句；右侧是一份商品归类台账——表头未声明税则版本，第 1 行子目 847140 与商品编号 8471300000 不符；下方把商品编号拆成十个数字格，用章 2 位、品目 4 位、子目 6 位、编号 10 位四条括号标出前缀关系；底部 issues[] 4 条差异、skipped[] 1 条未执行，结论留给审核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-tool-card-2026-12-13.png" width="100%" alt="dsh-hs-classify 真实工具结果卡片：DeepSeek Harness Web UI 中 hs_classify 工具调用展开后的输入参数与工具真实返回的商品归类核对报告（统计：错误 0 · 提示 2 · 参考 0；HC-001 的 hsCode「84713000」不符合 ^[0-9]{10}$，HC-002 它只有 8 位）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>hs_classify</code> 工具结果的真实渲染——输入是样例商品归类台账的绝对路径，输出是工具真实返回的 Markdown 核对报告（统计：错误 0 · 提示 2 · 参考 0；HC-001：第 1 行「hsCode」的值「84713000」不符合 <code>^[0-9]{10}$</code> 的形式；HC-002：它只有 8 位，不是 10 位；0 项规则未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-hs-classify
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **核对整份商品归类台账：哪一行、哪一栏、差什么，逐条列出。**
 
@@ -328,6 +327,8 @@ node samples/quickstart/run.mjs
 | `tests/` | vitest；每条规则都有成对的合规/违规夹具 |
 | `samples/quickstart/` | 可复跑的最小样例与期望输出 |
 | `scripts/` | 门禁脚本与配图生成脚本 |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-hs-classify-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画 hero 横幅、手写 SVG 画结构图；命令：`python scripts/gen-readme-assets.py`），产出 `docs/assets/dsh-hs-classify-hero-{zh,en}-{light,dark}.webp` 与 `docs/assets/dsh-hs-classify-flow-v5-{light,dark}.svg`。旧的单版/双版流程图保留在 `docs/assets/` 以防外链失效。仓库内没有 benchmark 数据，因此不出 evidence 图。
 
