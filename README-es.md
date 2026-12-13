@@ -7,6 +7,8 @@
 
 # dsh-hs-classify
 
+Versión actual `0.2.20`.
+
 **Verifica un registro completo de clasificación de mercancías: qué fila, qué columna y qué difiere, una por una.**
 
 Un verificador de DeepSeek Harness para declarantes y clasificadores de aduanas: solo comprueba la coherencia estructural de los códigos y los niveles — no modifica el original, no consulta el arancel y no emite un dictamen de clasificación.
