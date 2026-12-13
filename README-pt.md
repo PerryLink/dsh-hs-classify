@@ -45,9 +45,9 @@ dsh plugin --profile <name> add dsh-hs-classify
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-hs-classify: o cabeçalho do registo e duas linhas de material à esquerda; o código de dez dígitos sobe uma escada de prefixos 2 / 4 / 6 / 10, onde a subposição 847140 diverge do código 8471300000 no dígito 5; o cabeçalho e os restantes campos de linha marcam a regra que lê cada um; à direita, dois canais — issues[] (4 diferenças) e skipped[] (1 não executada) — convergem na projeção markdown / reportJson de buildView(), com a conclusão deixada ao revisor">
 </picture>
 
-![dsh-hs-classify: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
+![dsh-hs-classify: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 

@@ -7,7 +7,7 @@
 
 # dsh-hs-classify
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **核对整份商品归类台账：哪一行、哪一栏、差什么，逐条列出。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-hs-classify
 
 ## 它是什么
 
-![dsh-hs-classify 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
+![dsh-hs-classify 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-hs-classify` 读取一份商品归类台账——表头加每个商品项一行——核对其中编号与层级记录的结构：商品编号是不是十位数字，章、品目、子目是不是该编号的逐级前缀，层级有没有由粗到细，每行有没有填归类依据，表头有没有声明税则版本，项号在台账内是否唯一，品名栏有没有残留模板占位符。它把差异逐条列成「哪一行、哪一栏、差什么」，无法执行的检查放进 `skipped` 并写明原因。它不改原件，不上传材料，不查税则，也不判断商品应当归入哪个编号。
 

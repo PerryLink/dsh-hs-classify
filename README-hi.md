@@ -45,9 +45,9 @@ dsh plugin --profile <name> add dsh-hs-classify
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-flow-v5-light.svg" width="100%" alt="dsh-hs-classify संरचना: बाईं ओर रजिस्टर का हेडर और सामग्री की दो पंक्तियाँ; दस अंकों का माल-कोड 2 / 4 / 6 / 10 पूर्व-खंड सीढ़ी पर चढ़ता है, जहाँ उप-हेडिंग 847140 अंक 5 पर कोड 8471300000 से अलग होती है; हेडर और अन्य पंक्ति-फ़ील्ड बताते हैं कि कौन-सा नियम क्या पढ़ता है; दाईं ओर दो चैनल — issues[] (4 अंतर) और skipped[] (1 नहीं चला) — buildView() के markdown / reportJson प्रक्षेपण में मिलते हैं, निर्णय समीक्षक के पास है">
 </picture>
 
-![dsh-hs-classify का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
+![dsh-hs-classify का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-hs-classify/main/docs/assets/dsh-hs-classify-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 
