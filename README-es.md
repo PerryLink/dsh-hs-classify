@@ -6,7 +6,7 @@
 
 # dsh-hs-classify
 
-Versión actual `0.2.21`.
+Versión actual `0.2.22`.
 
 **Verifica un registro completo de clasificación de mercancías: qué fila, qué columna y qué difiere, una por una.**
 
