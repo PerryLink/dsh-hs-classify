@@ -6,7 +6,7 @@
 
 # dsh-hs-classify
 
-Current version `0.2.23`.
+Current version `0.2.24`.
 
 **Check a whole commodity-classification register: which row, which column, what differs — one line at a time.**
 
