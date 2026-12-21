@@ -6,7 +6,7 @@
 
 # dsh-hs-classify
 
-Versão atual `0.2.24`.
+Versão atual `0.2.25`.
 
 **Verifique um registo completo de classificação de mercadorias: que linha, que coluna e o que difere, uma a uma.**
 
