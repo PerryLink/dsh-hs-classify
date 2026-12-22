@@ -1,7 +1,7 @@
 {
   "name": "dsh-hs-classify",
   "version": "0.2.25",
-  "description": "商品归类层级一致性核对（按章、品目、子目与商品编号的层级关系核对自洽，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness 纯本地只读商品归类台账核查插件，核对 10 位商品编号、章/品目/子目前缀层级、归类依据、税则版本、项号唯一性与占位符并输出差异清单",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -29,7 +29,8 @@
     "docs/assets/quickstart.png",
     "docs/assets/dsh-hs-classify-tool-card-2026-12-13.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/*.md"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",
@@ -70,7 +71,9 @@
     "dsh",
     "dsh-plugin",
     "cordis",
-    "classify"
+    "hs-code",
+    "customs-classify",
+    "tariff-check"
   ],
   "author": {
     "name": "PerryLink"
