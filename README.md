@@ -26,6 +26,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-hs-classify
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/HC-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在 profile patch 中启用插件（默认即可运行，自动加载随包 `rules/hs-classify.yaml`）：
 
 ```yaml
@@ -37,11 +44,16 @@ dsh plugin --profile <name> add dsh-hs-classify
 3. 验证插件已加载，并用仓库自带样例运行一次（需先执行 `pnpm run build` 生成 `lib/`）：
 
 ```sh
+# macOS / Linux
 dsh --profile <name> --dump-config | grep 'dsh-hs-classify'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-hs-classify'
 node samples/quickstart/run.mjs
 ```
 
 样例输出摘要为 `hs_classify: 2 issue(s) — error 0, warn 2, info 0` 与 `skipped: 0`（对应 `samples/quickstart/expected/result.json`）。卸载请执行 `dsh plugin --profile <name> remove dsh-hs-classify`。
+
+**首跑对话示例**：*「用 `dsh-hs-classify` 核验我的进出口商品归类台账，检查 10 位 HS 编码层级一致性与归类依据缺项。」*
 
 ## 核心能力
 

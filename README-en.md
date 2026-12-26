@@ -26,6 +26,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline re
 dsh plugin --profile <name> add dsh-hs-classify
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/HC-001-unsafe.json`)*
+
+
 2. Enable it in your profile patch (defaults use `rules/hs-classify.yaml` automatically):
 
 ```yaml
@@ -37,11 +44,16 @@ dsh plugin --profile <name> add dsh-hs-classify
 3. Verify registration and run the bundled sample (run `pnpm run build` first to emit `lib/`):
 
 ```sh
+# macOS / Linux
 dsh --profile <name> --dump-config | grep 'dsh-hs-classify'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-hs-classify'
 node samples/quickstart/run.mjs
 ```
 
 Expected output summary: `hs_classify: 2 issue(s) — error 0, warn 2, info 0` and `skipped: 0` (matching `samples/quickstart/expected/result.json`). Uninstall via `dsh plugin --profile <name> remove dsh-hs-classify`.
+
+**First-run chat prompt:** *"Check my HS classification ledger with `dsh-hs-classify` for 10-digit prefix hierarchy mismatches and missing classification basis."*
 
 ## Core Capabilities
 
