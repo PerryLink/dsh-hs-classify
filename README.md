@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -55,6 +55,11 @@ node samples/quickstart/run.mjs
 
 **首跑对话示例**：*「用 `dsh-hs-classify` 核验我的进出口商品归类台账，检查 10 位 HS 编码层级一致性与归类依据缺项。」*
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **六条规则覆盖编号与层级自洽**：核对 10 位数字商品编号（`HC-001`）、章/品目/子目（2/4/6 位）逐级前缀一致性（`HC-002`）、归类依据填写（`HC-003`）、表头税则版本声明（`HC-004`）、项号唯一性（`HC-005`）与品名模板占位符排查（`HC-006`）。
@@ -94,7 +99,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **宿主与运行时**：DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.7.0`。
+- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.7.0`。
 - **变更记录**：版本演进与兼容调整见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 扩展与进阶
